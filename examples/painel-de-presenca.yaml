@@ -1,0 +1,26 @@
+# Presença da casa em duas colunas — ocupação (mmWave) e movimento (PIR)
+# convivendo no mesmo painel.
+type: grid
+columns: 2
+square: false
+cards:
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.ocupacao_humana_na_sala_de_tv_occupancy
+    name: SALA DE TV
+    secondary_info: last-changed
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.ocupacao_humana_na_sala_de_jantar_occupancy
+    name: JANTAR
+    secondary_info: last-changed
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.ocupacao_humana_no_escritorio_occupancy
+    name: ESCRITÓRIO
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.presenca_humana_na_suite_occupancy
+    name: SUÍTE
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.movimento_no_banheiro_da_suite
+    name: BANHEIRO SUÍTE
+  - type: custom:mw-occupancy-motion-card
+    entity: binary_sensor.sensor_z_wave_do_corredor_motion_detection
+    name: CORREDOR

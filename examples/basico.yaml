@@ -1,0 +1,4 @@
+# O mínimo: ícone, nome, estado e bateria vêm sozinhos.
+type: custom:mw-occupancy-motion-card
+entity: binary_sensor.ocupacao_humana_na_sala_de_tv_occupancy
+name: SALA DE TV
